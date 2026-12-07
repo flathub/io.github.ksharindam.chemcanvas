@@ -1,9 +1,9 @@
 id: io.github.ksharindam.chemcanvas
 runtime: org.kde.Platform
-runtime-version: '5.15-25.08'
+runtime-version: '6.11'
 sdk: org.kde.Sdk
 base: com.riverbankcomputing.PyQt.BaseApp
-base-version: '5.15-25.08'
+base-version: '6.11'
 cleanup-commands:
   - /app/cleanup-BaseApp.sh
 build-options:
@@ -23,11 +23,11 @@ modules:
     build-commands:
       - pip3 install --no-build-isolation --prefix=/app .
       - install -Dm644 ./data/chemcanvas.svg /app/share/icons/hicolor/scalable/apps/io.github.ksharindam.chemcanvas.svg
-      - desktop-file-edit --set-icon=io.github.ksharindam.chemcanvas ./data/chemcanvas.desktop
-      - install -Dm644 ./data/chemcanvas.desktop /app/share/applications/io.github.ksharindam.chemcanvas.desktop
+      - desktop-file-edit --set-icon=io.github.ksharindam.chemcanvas ./data/io.github.ksharindam.chemcanvas.desktop
+      - install -Dm644 ./data/io.github.ksharindam.chemcanvas.desktop /app/share/applications/
       - install -Dm644 ./data/io.github.ksharindam.chemcanvas.metainfo.xml /app/share/metainfo/
       - install -Dm644 ./data/chemcanvas-mime.xml /app/share/mime/packages/io.github.ksharindam.chemcanvas-mime.xml
     sources:
       - type: git
         url: https://github.com/ksharindam/chemcanvas.git
-        commit: 2c62054be57e3d0f77ed0c980397995b1def6563
+        commit: 86571f8ad698fdb57e681e6bf0de72223137bda8
